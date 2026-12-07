@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/repo/who-gets-to-build-ai
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 19 items
+
+tests/test_model.py::test_row_count_and_no_duplicates PASSED             [  5%]
+tests/test_model.py::test_percentages_in_range PASSED                    [ 10%]
+tests/test_model.py::test_cutoff_is_four_fifths_rule PASSED              [ 15%]
+tests/test_model.py::test_target_matches_definition PASSED               [ 21%]
+tests/test_model.py::test_only_earnings_can_be_missing PASSED            [ 26%]
+tests/test_model.py::test_no_target_leakage_in_features PASSED           [ 31%]
+tests/test_model.py::test_beats_majority_guess[model_a] PASSED           [ 36%]
+tests/test_model.py::test_beats_majority_guess[model_b] PASSED           [ 42%]
+tests/test_model.py::test_same_seed_same_predictions PASSED              [ 47%]
+tests/test_model.py::test_group_imputation_uses_training_data_only PASSED [ 52%]
+tests/test_model.py::test_missing_earnings_row_is_filled_not_dropped PASSED [ 57%]
+tests/test_model.py::test_health_reports_new_version PASSED              [ 63%]
+tests/test_model.py::test_predict_valid PASSED                           [ 68%]
+tests/test_model.py::test_predict_without_earnings PASSED                [ 73%]
+tests/test_model.py::test_predict_rejects_bad_requests[payload0-headers0-422] PASSED [ 78%]
+tests/test_model.py::test_predict_rejects_bad_requests[payload1-headers1-401] PASSED [ 84%]
+tests/test_model.py::test_predict_rejects_bad_requests[payload2-headers2-422] PASSED [ 89%]
+tests/test_model.py::test_predict_rejects_bad_requests[payload3-headers3-422] PASSED [ 94%]
+tests/test_model.py::test_predict_rejects_bad_requests[payload4-headers4-422] PASSED [100%]
+
+============================== 19 passed in 3.76s ==============================

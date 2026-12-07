@@ -1,0 +1,8 @@
+health: {'status': 'ok', 'model_version': '1.1.0', 'trained_on': 'BLS CPS 2025 Tables 11 and 39'}
+software developers: {'underrepresented': True, 'probability': 0.847, 'model_version': '1.1.0', 'note': 'Occupation-level estimate for workforce research only. Not for decisions about individuals.'}
+computer support specialists: {'underrepresented': False, 'probability': 0.448, 'model_version': '1.1.0', 'note': 'Occupation-level estimate for workforce research only. Not for decisions about individuals.'}
+no key -> 422
+bad key -> 401
+bad input (pct_women=140) -> 422
+unknown group -> 422
+latency over 200 requests: median 40.1 ms, p95 49.7 ms

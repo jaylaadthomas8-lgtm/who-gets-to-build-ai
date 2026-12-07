@@ -1,0 +1,367 @@
+occupation,group,employed,pct_black,median_weekly_earnings,underrep,oof_prob_A,pred_A,error
+Chief executives,Management occupations,1802.0,5.6,2908.0,1,0.7629974730252009,1,correct
+General and operations managers,Management occupations,1379.0,8.4,1739.0,1,0.5561359690645504,1,correct
+Advertising and promotions managers,Management occupations,61.0,16.0,1655.0,0,0.6910426051933451,1,false positive
+Marketing managers,Management occupations,669.0,5.7,1890.0,1,0.7422728991956634,1,correct
+Sales managers,Management occupations,563.0,5.0,1997.0,1,0.7821694577698672,1,correct
+Public relations and fundraising managers,Management occupations,141.0,4.1,1741.0,1,0.684030575388545,1,correct
+Administrative services managers,Management occupations,113.0,5.1,1450.0,1,0.4034537265017183,0,false negative
+Facilities managers,Management occupations,128.0,11.4,1538.0,0,0.6689144736634783,1,false positive
+Computer and information systems managers,Management occupations,646.0,4.5,2599.0,1,0.8771298382589728,1,correct
+Financial managers,Management occupations,1431.0,9.6,1877.0,1,0.678644783468032,1,correct
+Human resources managers,Management occupations,314.0,9.8,1833.0,1,0.6112167475995628,1,correct
+Training and development managers,Management occupations,68.0,18.0,1411.0,0,0.55099824386189,1,false positive
+Industrial production managers,Management occupations,345.0,4.8,1905.0,1,0.7668544640071662,1,correct
+Purchasing managers,Management occupations,222.0,5.1,1752.0,1,0.5675168944689757,1,correct
+"Transportation, storage, and distribution managers",Management occupations,415.0,13.4,1340.0,0,0.48181707103772664,0,correct
+"Farmers, ranchers, and other agricultural managers",Management occupations,810.0,1.7,1045.0,1,0.5373506190051786,1,correct
+Construction managers,Management occupations,1199.0,5.6,1879.0,1,0.6671294324437431,1,correct
+Education and childcare administrators,Management occupations,1052.0,16.2,1769.0,0,0.6517755959324224,1,false positive
+Architectural and engineering managers,Management occupations,197.0,3.7,2906.0,1,0.873562886966463,1,correct
+Food service managers,Management occupations,1159.0,11.2,1032.0,0,0.3357346921237715,0,correct
+Entertainment and recreation managers,Management occupations,65.0,10.4,,0,0.5750876952721798,1,false positive
+Lodging managers,Management occupations,117.0,6.5,1270.0,1,0.3262075910114407,0,false negative
+Medical and health services managers,Management occupations,905.0,16.5,1595.0,0,0.5788123722541392,1,false positive
+"Property, real estate, and community association managers",Management occupations,790.0,12.3,1384.0,0,0.39204190178394016,0,correct
+Social and community service managers,Management occupations,471.0,16.2,1473.0,0,0.5310965527614383,1,false positive
+"Personal service managers, all other",Management occupations,184.0,13.4,1014.0,0,0.40948356110043027,0,correct
+"Managers, all other",Management occupations,5471.0,8.3,1905.0,1,0.7224972700779979,1,correct
+"Agents and business managers of artists, performers, and athletes",Business and financial operations occupations,60.0,4.2,,1,0.44041203729354733,0,false negative
+"Wholesale and retail buyers, except farm products",Business and financial operations occupations,179.0,8.3,1101.0,1,0.3990692017396503,0,false negative
+"Purchasing agents, except wholesale, retail, and farm products",Business and financial operations occupations,296.0,8.4,1401.0,1,0.4054890177997573,0,false negative
+"Claims adjusters, appraisers, examiners, and investigators",Business and financial operations occupations,389.0,21.8,1325.0,0,0.4738485470327828,0,correct
+Compliance officers,Business and financial operations occupations,312.0,11.9,1518.0,0,0.6035985138457057,1,false positive
+Cost estimators,Business and financial operations occupations,146.0,3.2,1767.0,1,0.6104051557774322,1,correct
+Human resources workers,Business and financial operations occupations,897.0,13.4,1488.0,0,0.4045562093860946,0,correct
+"Compensation, benefits, and job analysis specialists",Business and financial operations occupations,61.0,27.6,1336.0,0,0.49351899899671264,0,correct
+Training and development specialists,Business and financial operations occupations,210.0,17.7,1426.0,0,0.4597047286544388,0,correct
+Logisticians,Business and financial operations occupations,209.0,19.3,1307.0,0,0.30754274508392376,0,correct
+Project management specialists,Business and financial operations occupations,1150.0,11.1,2016.0,0,0.805746812222702,1,false positive
+Management analysts,Business and financial operations occupations,1084.0,9.1,1847.0,1,0.6723195839293362,1,correct
+"Meeting, convention, and event planners",Business and financial operations occupations,201.0,12.0,1394.0,0,0.4672277885677653,0,correct
+Fundraisers,Business and financial operations occupations,78.0,5.9,1622.0,1,0.5377778421482236,1,correct
+Market research analysts and marketing specialists,Business and financial operations occupations,542.0,8.1,1755.0,1,0.5674945970241113,1,correct
+"Business operations specialists, all other",Business and financial operations occupations,595.0,12.6,1471.0,0,0.4933687380815141,0,correct
+Accountants and auditors,Business and financial operations occupations,1766.0,10.3,1731.0,0,0.6183997517121287,1,false positive
+Property appraisers and assessors,Business and financial operations occupations,70.0,10.9,,0,0.6253742258632715,1,false positive
+Budget analysts,Business and financial operations occupations,67.0,4.8,1768.0,1,0.6588269657585191,1,correct
+Financial and investment analysts,Business and financial operations occupations,422.0,9.0,1910.0,1,0.8115579554679403,1,correct
+Personal financial advisors,Business and financial operations occupations,576.0,7.6,1897.0,1,0.8108002853257202,1,correct
+Insurance underwriters,Business and financial operations occupations,142.0,7.7,1738.0,1,0.6430452250398571,1,correct
+Credit counselors and loan officers,Business and financial operations occupations,352.0,12.0,1405.0,0,0.519822048452463,1,false positive
+"Tax examiners and collectors, and revenue agents",Business and financial operations occupations,52.0,26.0,,0,0.5427436840211779,1,false positive
+Tax preparers,Business and financial operations occupations,134.0,14.3,1312.0,0,0.30509068720163357,0,correct
+Other financial specialists,Business and financial operations occupations,115.0,7.4,1497.0,1,0.4950171799840567,0,false negative
+Computer systems analysts,Computer and mathematical occupations,569.0,15.0,1843.0,0,0.780163756606994,1,false positive
+Information security analysts,Computer and mathematical occupations,261.0,13.8,2287.0,0,0.7796050841960578,1,false positive
+Computer programmers,Computer and mathematical occupations,381.0,6.6,2043.0,1,0.7807262306764006,1,correct
+Software developers,Computer and mathematical occupations,2254.0,5.4,2506.0,1,0.7428863643276349,1,correct
+Software quality assurance analysts and testers,Computer and mathematical occupations,72.0,7.2,1670.0,1,0.6293527568169192,1,correct
+Web developers,Computer and mathematical occupations,66.0,10.7,,0,0.4918306124919024,0,correct
+Web and digital interface designers,Computer and mathematical occupations,69.0,6.1,,1,0.36749143422613556,0,false negative
+Computer support specialists,Computer and mathematical occupations,677.0,13.1,1446.0,0,0.5820708706334928,1,false positive
+Database administrators and architects,Computer and mathematical occupations,148.0,6.5,2405.0,1,0.8373132158812107,1,correct
+Network and computer systems administrators,Computer and mathematical occupations,154.0,17.3,1763.0,0,0.6158479554721467,1,false positive
+Computer network architects,Computer and mathematical occupations,96.0,11.0,2259.0,0,0.7693518770520048,1,false positive
+"Computer occupations, all other",Computer and mathematical occupations,1181.0,12.9,1742.0,0,0.6727182553979099,1,false positive
+Operations research analysts,Computer and mathematical occupations,178.0,13.3,1768.0,0,0.6519650637451997,1,false positive
+Statisticians,Computer and mathematical occupations,50.0,4.0,1880.0,1,0.8033656909855369,1,correct
+Other mathematical science occupations,Computer and mathematical occupations,486.0,7.9,1985.0,1,0.7405768268196544,1,correct
+"Architects, except landscape and naval",Architecture and engineering occupations,254.0,4.4,2009.0,1,0.8782168028928924,1,correct
+Aerospace engineers,Architecture and engineering occupations,168.0,4.5,2205.0,1,0.7308021894181639,1,correct
+Chemical engineers,Architecture and engineering occupations,85.0,1.9,2416.0,1,0.9042075603936421,1,correct
+Civil engineers,Architecture and engineering occupations,525.0,9.0,1999.0,1,0.8015376660724804,1,correct
+Computer hardware engineers,Architecture and engineering occupations,94.0,5.4,2478.0,1,0.8920940642517048,1,correct
+Electrical and electronics engineers,Architecture and engineering occupations,284.0,3.6,2226.0,1,0.9027049401441876,1,correct
+"Industrial engineers, including health and safety",Architecture and engineering occupations,274.0,7.1,1900.0,1,0.8920530178851906,1,correct
+Materials engineers,Architecture and engineering occupations,56.0,2.4,1858.0,1,0.8086606546190851,1,correct
+Mechanical engineers,Architecture and engineering occupations,419.0,2.4,2080.0,1,0.8283691910839224,1,correct
+"Engineers, all other",Architecture and engineering occupations,685.0,6.2,2162.0,1,0.8688954197387542,1,correct
+Other drafters,Architecture and engineering occupations,79.0,4.8,1229.0,1,0.5048404231094875,1,correct
+Electrical and electronic engineering technologists and technicians,Architecture and engineering occupations,79.0,10.3,1572.0,0,0.643727965569167,1,false positive
+"Other engineering technologists and technicians, except drafters",Architecture and engineering occupations,385.0,10.9,1262.0,0,0.4839412935398567,0,correct
+Surveying and mapping technicians,Architecture and engineering occupations,52.0,5.1,,1,0.5422449814161906,1,correct
+Biological scientists,"Life, physical, and social science occupations",100.0,3.5,1568.0,1,0.636358793246156,1,correct
+Medical scientists,"Life, physical, and social science occupations",102.0,5.8,1764.0,1,0.7605375379130411,1,correct
+Chemists and materials scientists,"Life, physical, and social science occupations",106.0,5.5,2079.0,1,0.862491945988759,1,correct
+"Environmental scientists and specialists, including health","Life, physical, and social science occupations",63.0,2.7,1839.0,1,0.6561984239099956,1,correct
+"Physical scientists, all other","Life, physical, and social science occupations",362.0,10.4,1752.0,0,0.8571727711696235,1,false positive
+Other psychologists,"Life, physical, and social science occupations",152.0,4.8,1912.0,1,0.7508297463594245,1,correct
+Agricultural and food science technicians,"Life, physical, and social science occupations",55.0,1.6,975.0,1,0.2625893690162263,0,false negative
+Chemical technicians,"Life, physical, and social science occupations",75.0,16.9,1126.0,0,0.44314924096346325,0,correct
+"Other life, physical, and social science technicians","Life, physical, and social science occupations",386.0,10.5,1236.0,0,0.48047531830799983,0,correct
+Occupational health and safety specialists and technicians,"Life, physical, and social science occupations",83.0,12.5,1173.0,0,0.48976914540057515,0,correct
+Substance abuse and behavioral disorder counselors,Community and social service occupations,164.0,20.6,1120.0,0,0.26826880494986816,0,correct
+"Educational, guidance, and career counselors and advisors",Community and social service occupations,348.0,18.8,1330.0,0,0.2468959446291305,0,correct
+Mental health counselors,Community and social service occupations,218.0,22.0,1371.0,0,0.5057194155716485,1,false positive
+"Counselors, all other",Community and social service occupations,257.0,19.1,1149.0,0,0.4165406625020994,0,correct
+"Child, family, and school social workers",Community and social service occupations,83.0,24.3,1426.0,0,0.3868978349476434,0,correct
+Healthcare social workers,Community and social service occupations,118.0,16.2,1361.0,0,0.45735084827065464,0,correct
+"Social workers, all other",Community and social service occupations,596.0,21.8,1298.0,0,0.2540870297871033,0,correct
+Probation officers and correctional treatment specialists,Community and social service occupations,67.0,22.6,1296.0,0,0.2830456190969775,0,correct
+Social and human service assistants,Community and social service occupations,210.0,16.6,1071.0,0,0.21926086666852904,0,correct
+Other community and social service specialists,Community and social service occupations,121.0,20.8,1275.0,0,0.3415820158195658,0,correct
+Clergy,Community and social service occupations,405.0,11.6,1367.0,0,0.5144406263627758,1,false positive
+"Directors, religious activities and education",Community and social service occupations,82.0,7.4,1198.0,1,0.49750597001001023,0,false negative
+"Religious workers, all other",Community and social service occupations,82.0,4.9,1019.0,1,0.41026933068932925,0,false negative
+Lawyers,Legal occupations,1146.0,5.9,2622.0,1,0.7202613454315518,1,correct
+"Judges, magistrates, and other judicial workers",Legal occupations,57.0,18.2,2292.0,0,0.6926469400469449,1,false positive
+Paralegals and legal assistants,Legal occupations,486.0,11.4,1232.0,0,0.28321504658906116,0,correct
+"Title examiners, abstractors, and searchers",Legal occupations,96.0,7.2,1142.0,1,0.41216889606509755,0,false negative
+"Legal support workers, all other",Legal occupations,79.0,14.6,1280.0,0,0.31454437807072344,0,correct
+Postsecondary teachers,"Education, training, and library occupations",1058.0,6.6,1875.0,1,0.7558061482775752,1,correct
+Preschool and kindergarten teachers,"Education, training, and library occupations",644.0,17.5,840.0,0,0.31193980692987666,0,correct
+Elementary and middle school teachers,"Education, training, and library occupations",3511.0,10.5,1275.0,0,0.3903168407222383,0,correct
+Secondary school teachers,"Education, training, and library occupations",790.0,8.2,1455.0,1,0.5548306829827924,1,correct
+Special education teachers,"Education, training, and library occupations",349.0,8.4,1287.0,1,0.5364369664059613,1,correct
+Tutors,"Education, training, and library occupations",165.0,10.6,,0,0.44557352612104345,0,correct
+Other teachers and instructors,"Education, training, and library occupations",1018.0,12.0,1189.0,0,0.3479502625745866,0,correct
+"Archivists, curators, and museum technicians","Education, training, and library occupations",78.0,0.5,1329.0,1,0.5475211750157729,1,correct
+Librarians and media collections specialists,"Education, training, and library occupations",195.0,7.5,1217.0,1,0.5584205548972557,1,correct
+Teaching assistants,"Education, training, and library occupations",1462.0,11.6,766.0,0,0.16984195091761203,0,correct
+Other educational instruction and library workers,"Education, training, and library occupations",151.0,16.5,1304.0,0,0.4110718292739044,0,correct
+Artists and related workers,"Arts, design, entertainment, sports, and media occupations",302.0,7.6,1516.0,1,0.631484708284555,1,correct
+Graphic designers,"Arts, design, entertainment, sports, and media occupations",285.0,6.8,1231.0,1,0.5840040438167283,1,correct
+Interior designers,"Arts, design, entertainment, sports, and media occupations",125.0,5.1,1400.0,1,0.6175084522847092,1,correct
+Other designers,"Arts, design, entertainment, sports, and media occupations",379.0,4.5,1519.0,1,0.6005206038792185,1,correct
+Producers and directors,"Arts, design, entertainment, sports, and media occupations",216.0,13.8,1790.0,0,0.7051571655191943,1,false positive
+Coaches and scouts,"Arts, design, entertainment, sports, and media occupations",362.0,10.6,1163.0,0,0.6941445742544016,1,false positive
+Music directors and composers,"Arts, design, entertainment, sports, and media occupations",58.0,16.6,,0,0.6497510592295741,1,false positive
+Musicians and singers,"Arts, design, entertainment, sports, and media occupations",167.0,9.1,,1,0.5846692966317502,1,correct
+"Entertainers and performers, sports and related workers, all other","Arts, design, entertainment, sports, and media occupations",63.0,6.0,,1,0.543380079785065,1,correct
+"News analysts, reporters, and journalists","Arts, design, entertainment, sports, and media occupations",86.0,11.7,1871.0,0,0.843245828568801,1,false positive
+Public relations specialists,"Arts, design, entertainment, sports, and media occupations",135.0,10.3,1830.0,0,0.7108924995561562,1,false positive
+Editors,"Arts, design, entertainment, sports, and media occupations",113.0,7.8,1381.0,1,0.6191092507790402,1,correct
+Technical writers,"Arts, design, entertainment, sports, and media occupations",54.0,10.1,,1,0.6080256691767515,1,correct
+Writers and authors,"Arts, design, entertainment, sports, and media occupations",234.0,7.7,1439.0,1,0.639005578865653,1,correct
+Interpreters and translators,"Arts, design, entertainment, sports, and media occupations",97.0,3.7,,1,0.4439558683668182,0,false negative
+"Broadcast, sound, and lighting technicians","Arts, design, entertainment, sports, and media occupations",121.0,8.7,1465.0,1,0.5062531377749824,1,correct
+Photographers,"Arts, design, entertainment, sports, and media occupations",216.0,1.8,1022.0,1,0.5313938104871794,1,correct
+"Television, video, and film camera operators and editors","Arts, design, entertainment, sports, and media occupations",129.0,8.6,1800.0,1,0.7202466061280473,1,correct
+Chiropractors,Healthcare practitioners and technical occupations,66.0,2.4,,1,0.37043661167002906,0,false negative
+Dentists,Healthcare practitioners and technical occupations,192.0,3.9,3293.0,1,0.7493013479982767,1,correct
+Dietitians and nutritionists,Healthcare practitioners and technical occupations,136.0,10.3,1342.0,0,0.5649724578548825,1,false positive
+Pharmacists,Healthcare practitioners and technical occupations,365.0,10.0,2490.0,1,0.8489027053536876,1,correct
+Other physicians,Healthcare practitioners and technical occupations,929.0,5.6,3100.0,1,0.8455110634657848,1,correct
+Surgeons,Healthcare practitioners and technical occupations,73.0,6.2,4749.0,1,0.8393199763327475,1,correct
+Physician assistants,Healthcare practitioners and technical occupations,153.0,4.8,2408.0,1,0.6720066843440413,1,correct
+Occupational therapists,Healthcare practitioners and technical occupations,138.0,3.9,1594.0,1,0.6875759147184923,1,correct
+Physical therapists,Healthcare practitioners and technical occupations,338.0,3.3,1743.0,1,0.6682866606277673,1,correct
+Respiratory therapists,Healthcare practitioners and technical occupations,89.0,20.4,1366.0,0,0.3510864520184983,0,correct
+Speech-language pathologists,Healthcare practitioners and technical occupations,203.0,7.4,1573.0,1,0.7061761490345412,1,correct
+"Therapists, all other",Healthcare practitioners and technical occupations,323.0,13.3,1332.0,0,0.36198306129522795,0,correct
+Veterinarians,Healthcare practitioners and technical occupations,91.0,1.6,2302.0,1,0.6939840797846111,1,correct
+Registered nurses,Healthcare practitioners and technical occupations,3528.0,16.0,1563.0,0,0.5511732743581318,1,false positive
+Nurse practitioners,Healthcare practitioners and technical occupations,325.0,11.1,2373.0,0,0.8390446403693057,1,false positive
+Clinical laboratory technologists and technicians,Healthcare practitioners and technical occupations,313.0,16.0,1233.0,0,0.35006009421481454,0,correct
+Dental hygienists,Healthcare practitioners and technical occupations,203.0,7.2,1496.0,1,0.5504442227913806,1,correct
+Cardiovascular technologists and technicians,Healthcare practitioners and technical occupations,67.0,19.2,1198.0,0,0.49079773736567206,0,correct
+Diagnostic medical sonographers,Healthcare practitioners and technical occupations,119.0,8.8,1786.0,1,0.5458545998973086,1,correct
+Radiologic technologists and technicians,Healthcare practitioners and technical occupations,274.0,7.7,1350.0,1,0.3803362918016835,0,false negative
+Magnetic resonance imaging technologists,Healthcare practitioners and technical occupations,64.0,13.4,1436.0,0,0.6289061539880285,1,false positive
+Emergency medical technicians,Healthcare practitioners and technical occupations,135.0,6.0,1013.0,1,0.3638515069761447,0,false negative
+Paramedics,Healthcare practitioners and technical occupations,117.0,5.0,1636.0,1,0.6101852522023593,1,correct
+Pharmacy technicians,Healthcare practitioners and technical occupations,373.0,12.9,925.0,0,0.3842206775044831,0,correct
+Psychiatric technicians,Healthcare practitioners and technical occupations,142.0,22.9,1069.0,0,0.3748193669253742,0,correct
+Surgical technologists,Healthcare practitioners and technical occupations,107.0,16.4,1231.0,0,0.40325976473156544,0,correct
+Veterinary technologists and technicians,Healthcare practitioners and technical occupations,145.0,5.4,835.0,1,0.5026592882189187,1,correct
+Dietetic technicians and ophthalmic medical technicians,Healthcare practitioners and technical occupations,68.0,20.9,700.0,0,0.4203511266919234,0,correct
+Licensed practical and licensed vocational nurses,Healthcare practitioners and technical occupations,545.0,28.6,1084.0,0,0.42106644767396395,0,correct
+Medical records specialists,Healthcare practitioners and technical occupations,166.0,10.0,1027.0,1,0.48765368041522406,0,false negative
+"Opticians, dispensing",Healthcare practitioners and technical occupations,50.0,12.6,,0,0.42965868805545543,0,correct
+Miscellaneous health technologists and technicians,Healthcare practitioners and technical occupations,126.0,22.2,1204.0,0,0.4270972877726559,0,correct
+Other healthcare practitioners and technical occupations,Healthcare practitioners and technical occupations,139.0,14.1,1324.0,0,0.41227176888567996,0,correct
+Home health aides,Healthcare support occupations,726.0,30.8,752.0,0,0.2706620031364788,0,correct
+Personal care aides,Healthcare support occupations,1840.0,26.4,748.0,0,0.1734235424009226,0,correct
+Nursing assistants,Healthcare support occupations,1404.0,39.3,764.0,0,0.3708162510727727,0,correct
+Orderlies and psychiatric aides,Healthcare support occupations,60.0,29.2,817.0,0,0.378984043738419,0,correct
+Physical therapist assistants and aides,Healthcare support occupations,130.0,9.9,1080.0,1,0.5553551538789282,1,correct
+Massage therapists,Healthcare support occupations,183.0,6.7,904.0,1,0.41483484795749925,0,false negative
+Dental assistants,Healthcare support occupations,287.0,8.2,845.0,1,0.2914755631260316,0,false negative
+Medical assistants,Healthcare support occupations,680.0,17.5,862.0,0,0.24215547136191465,0,correct
+Veterinary assistants and laboratory animal caretakers,Healthcare support occupations,63.0,4.4,,1,0.46341532772893845,0,false negative
+Phlebotomists,Healthcare support occupations,144.0,32.2,800.0,0,0.2940108287290769,0,correct
+Other healthcare support workers,Healthcare support occupations,205.0,28.3,933.0,0,0.30892537333891135,0,correct
+First-line supervisors of correctional officers,Protective service occupations,50.0,26.9,,0,0.6408265269158966,1,false positive
+First-line supervisors of police and detectives,Protective service occupations,107.0,7.8,1890.0,1,0.5889126565817154,1,correct
+First-line supervisors of firefighting and prevention workers,Protective service occupations,55.0,4.9,1826.0,1,0.6665097352962568,1,correct
+First-line supervisors of security workers,Protective service occupations,85.0,11.8,1046.0,0,0.31834563236273944,0,correct
+Firefighters,Protective service occupations,352.0,8.2,1555.0,1,0.6329239958402741,1,correct
+Correctional officers and jailers,Protective service occupations,296.0,28.2,1220.0,0,0.5642624590638701,1,false positive
+Detectives and criminal investigators,Protective service occupations,155.0,12.8,1649.0,0,0.613404225744948,1,false positive
+Police officers,Protective service occupations,705.0,13.1,1480.0,0,0.44289784611643385,0,correct
+Private detectives and investigators,Protective service occupations,154.0,21.8,1425.0,0,0.37399305972990515,0,correct
+Security guards and gambling surveillance officers,Protective service occupations,962.0,36.0,819.0,0,0.15769201975757172,0,correct
+Crossing guards and flaggers,Protective service occupations,55.0,16.0,,0,0.5023353342030108,1,false positive
+Transportation security screeners,Protective service occupations,52.0,9.5,,1,0.3784837010602412,0,false negative
+Other protective service workers,Protective service occupations,194.0,4.9,837.0,1,0.3341781422194684,0,false negative
+Chefs and head cooks,Food preparation and serving related occupations,516.0,18.9,951.0,0,0.2810178958458158,0,correct
+First-line supervisors of food preparation and serving workers,Food preparation and serving related occupations,527.0,17.8,784.0,0,0.18810803024608527,0,correct
+Cooks,Food preparation and serving related occupations,2099.0,17.3,690.0,0,0.1679459381685366,0,correct
+Food preparation workers,Food preparation and serving related occupations,930.0,17.3,651.0,0,0.163113004766378,0,correct
+Bartenders,Food preparation and serving related occupations,432.0,7.4,1008.0,1,0.21131544105995842,0,false negative
+Fast food and counter workers,Food preparation and serving related occupations,959.0,13.9,610.0,0,0.14442779212930218,0,correct
+Waiters and waitresses,Food preparation and serving related occupations,1754.0,11.9,662.0,0,0.12804105556227618,0,correct
+"Food servers, nonrestaurant",Food preparation and serving related occupations,233.0,17.4,697.0,0,0.19477757501092352,0,correct
+Dining room and cafeteria attendants and bartender helpers,Food preparation and serving related occupations,256.0,15.0,650.0,0,0.21318091593842287,0,correct
+Dishwashers,Food preparation and serving related occupations,245.0,15.3,622.0,0,0.22130191956931516,0,correct
+"Hosts and hostesses, restaurant, lounge, and coffee shop",Food preparation and serving related occupations,326.0,8.5,605.0,1,0.19982933317934964,0,false negative
+First-line supervisors of housekeeping and janitorial workers,Building and grounds cleaning and maintenance occupations,354.0,16.3,929.0,0,0.27792390341469286,0,correct
+"First-line supervisors of landscaping, lawn service, and groundskeeping workers",Building and grounds cleaning and maintenance occupations,288.0,9.1,1037.0,1,0.4710237324491889,0,false negative
+Janitors and building cleaners,Building and grounds cleaning and maintenance occupations,2341.0,18.0,761.0,0,0.2779029461521894,0,correct
+Maids and housekeeping cleaners,Building and grounds cleaning and maintenance occupations,1392.0,15.0,690.0,0,0.20469059694250627,0,correct
+Pest control workers,Building and grounds cleaning and maintenance occupations,93.0,16.3,969.0,0,0.6089354034691793,1,false positive
+Landscaping and groundskeeping workers,Building and grounds cleaning and maintenance occupations,1114.0,10.4,783.0,0,0.5147947897724964,1,false positive
+Tree trimmers and pruners,Building and grounds cleaning and maintenance occupations,101.0,11.5,813.0,0,0.6121084680681175,1,false positive
+Animal trainers,Personal care and service occupations,55.0,0.0,,1,0.477737224082352,0,false negative
+Animal caretakers,Personal care and service occupations,364.0,4.1,733.0,1,0.3854631988967334,0,false negative
+Gambling services workers,Personal care and service occupations,97.0,10.3,1001.0,0,0.5858861014005917,1,false positive
+Other entertainment attendants and related workers,Personal care and service occupations,224.0,13.4,715.0,0,0.3702206769692695,0,correct
+Barbers,Personal care and service occupations,141.0,29.0,901.0,0,0.4291745370837998,0,correct
+"Hairdressers, hairstylists, and cosmetologists",Personal care and service occupations,747.0,12.2,752.0,0,0.3378580298405995,0,correct
+Manicurists and pedicurists,Personal care and service occupations,277.0,5.1,750.0,1,0.4583693702298781,0,false negative
+Skincare specialists,Personal care and service occupations,113.0,7.6,,1,0.4140353231997345,0,false negative
+"Baggage porters, bellhops, and concierges",Personal care and service occupations,80.0,11.1,996.0,0,0.3677048615652809,0,correct
+Tour and travel guides,Personal care and service occupations,56.0,1.4,,1,0.5618644453226694,1,correct
+Childcare workers,Personal care and service occupations,1106.0,16.8,685.0,0,0.2912293885971489,0,correct
+Exercise trainers and group fitness instructors,Personal care and service occupations,281.0,8.6,829.0,1,0.24986626716613186,0,false negative
+Recreation workers,Personal care and service occupations,170.0,11.0,756.0,0,0.5907820506189407,1,false positive
+"Personal care and service workers, all other",Personal care and service occupations,147.0,12.7,724.0,0,0.30436791223030213,0,correct
+First-line supervisors of retail sales workers,Sales and related occupations,2977.0,10.5,1080.0,0,0.46363720640740647,0,correct
+First-line supervisors of non-retail sales workers,Sales and related occupations,1036.0,8.8,1417.0,1,0.41091027415501447,0,false negative
+Cashiers,Sales and related occupations,2490.0,17.2,639.0,0,0.21518135363540045,0,correct
+Counter and rental clerks,Sales and related occupations,73.0,25.5,749.0,0,0.4196520240717957,0,correct
+Parts salespersons,Sales and related occupations,129.0,3.0,773.0,1,0.36668674976219773,0,false negative
+Retail salespersons,Sales and related occupations,2661.0,13.0,913.0,0,0.2693458577164407,0,correct
+Advertising sales agents,Sales and related occupations,138.0,8.6,1605.0,1,0.55815284281502,1,correct
+Insurance sales agents,Sales and related occupations,618.0,10.1,1254.0,1,0.4281886999150605,0,false negative
+"Securities, commodities, and financial services sales agents",Sales and related occupations,199.0,7.6,2084.0,1,0.865457602887895,1,correct
+Travel agents,Sales and related occupations,81.0,6.1,1106.0,1,0.4850656185839662,0,false negative
+"Sales representatives of services, except advertising, insurance, financial services, and travel",Sales and related occupations,695.0,10.2,1571.0,0,0.6915503145309014,1,false positive
+"Sales representatives, wholesale and manufacturing",Sales and related occupations,1145.0,7.3,1453.0,1,0.5016537683538562,1,correct
+Real estate brokers and sales agents,Sales and related occupations,1065.0,9.2,1253.0,1,0.38143001291519896,0,false negative
+Sales engineers,Sales and related occupations,58.0,0.0,2797.0,1,0.700301307166053,1,correct
+"Door-to-door sales workers, news and street vendors, and related workers",Sales and related occupations,254.0,10.8,908.0,0,0.380581837190434,0,correct
+"Sales and related workers, all other",Sales and related occupations,476.0,10.0,1179.0,1,0.3982321451468652,0,false negative
+First-line supervisors of office and administrative support workers,Office and administrative support occupations,1382.0,11.0,1184.0,0,0.30496292914304746,0,correct
+Bill and account collectors,Office and administrative support occupations,111.0,16.9,990.0,0,0.2857235539507487,0,correct
+Billing and posting clerks,Office and administrative support occupations,403.0,10.0,948.0,1,0.28883164213611706,0,false negative
+"Bookkeeping, accounting, and auditing clerks",Office and administrative support occupations,1254.0,8.4,1037.0,1,0.23780589427845017,0,false negative
+Payroll and timekeeping clerks,Office and administrative support occupations,166.0,10.5,1020.0,0,0.29060261829997097,0,correct
+Tellers,Office and administrative support occupations,224.0,14.8,827.0,0,0.14903624018658737,0,correct
+"Financial clerks, all other",Office and administrative support occupations,161.0,9.2,1441.0,1,0.33045872688845074,0,false negative
+"Court, municipal, and license clerks",Office and administrative support occupations,64.0,9.8,1002.0,1,0.36189990010225076,0,false negative
+Customer service representatives,Office and administrative support occupations,2600.0,17.7,934.0,0,0.12631669027572656,0,correct
+"Eligibility interviewers, government programs",Office and administrative support occupations,90.0,36.0,1115.0,0,0.1907530801920834,0,correct
+File Clerks,Office and administrative support occupations,147.0,15.6,953.0,0,0.17071155899174167,0,correct
+"Hotel, motel, and resort desk clerks",Office and administrative support occupations,99.0,16.2,707.0,0,0.17874593589874474,0,correct
+"Interviewers, except eligibility and loan",Office and administrative support occupations,172.0,18.0,827.0,0,0.29865141500000597,0,correct
+"Library assistants, clerical",Office and administrative support occupations,71.0,10.3,,0,0.4872616308963763,0,correct
+Loan interviewers and clerks,Office and administrative support occupations,84.0,14.2,1016.0,0,0.2269969788957046,0,correct
+Order clerks,Office and administrative support occupations,87.0,12.6,800.0,0,0.14593730339600988,0,correct
+"Human resources assistants, except payroll and timekeeping",Office and administrative support occupations,124.0,13.1,1065.0,0,0.27347637510210215,0,correct
+Receptionists and information clerks,Office and administrative support occupations,1247.0,16.9,820.0,0,0.21129404108307343,0,correct
+Reservation and transportation ticket agents and travel clerks,Office and administrative support occupations,125.0,30.3,910.0,0,0.3076245181324463,0,correct
+"Information and record clerks, all other",Office and administrative support occupations,101.0,13.8,1019.0,0,0.2547637579573442,0,correct
+Couriers and messengers,Office and administrative support occupations,949.0,21.2,863.0,0,0.15128298302263285,0,correct
+Public safety telecommunicators,Office and administrative support occupations,90.0,15.7,1029.0,0,0.2710253468551704,0,correct
+"Dispatchers, except police, fire, and ambulance",Office and administrative support occupations,180.0,15.3,1007.0,0,0.3489981276892253,0,correct
+Postal service clerks,Office and administrative support occupations,96.0,41.7,1097.0,0,0.4063927637194694,0,correct
+Postal service mail carriers,Office and administrative support occupations,371.0,24.9,1254.0,0,0.41796614220987516,0,correct
+"Postal service mail sorters, processors, and processing machine operators",Office and administrative support occupations,52.0,43.5,,0,0.3947074132380304,0,correct
+"Production, planning, and expediting clerks",Office and administrative support occupations,212.0,7.7,1293.0,1,0.3075279157816898,0,false negative
+"Shipping, receiving, and inventory clerks",Office and administrative support occupations,604.0,16.7,882.0,0,0.17061039741678385,0,correct
+"Weighers, measurers, checkers, and samplers, recordkeeping",Office and administrative support occupations,91.0,12.6,914.0,0,0.22091367839061554,0,correct
+Executive secretaries and executive administrative assistants,Office and administrative support occupations,249.0,12.1,1423.0,0,0.45496719204028846,0,correct
+Medical secretaries and administrative assistants,Office and administrative support occupations,103.0,20.0,1011.0,0,0.46904642103212213,0,correct
+"Secretaries and administrative assistants, except legal, medical, and executive",Office and administrative support occupations,1491.0,8.4,960.0,1,0.2587326350310063,0,false negative
+Data entry keyers,Office and administrative support occupations,229.0,20.2,897.0,0,0.23669205272418986,0,correct
+Word processors and typists,Office and administrative support occupations,62.0,9.3,,1,0.356591400125981,0,false negative
+Insurance claims and policy processing clerks,Office and administrative support occupations,274.0,26.9,901.0,0,0.37512058646648744,0,correct
+"Mail clerks and mail machine operators, except postal service",Office and administrative support occupations,63.0,22.8,,0,0.4062593981013102,0,correct
+"Office clerks, general",Office and administrative support occupations,1436.0,14.0,970.0,0,0.17548888637161236,0,correct
+"Office and administrative support workers, all other",Office and administrative support occupations,859.0,13.0,1080.0,0,0.15764944251448942,0,correct
+"First-line supervisors of farming, fishing, and forestry workers","Farming, fishing, and forestry occupations",50.0,2.5,,1,0.41867805313557305,0,false negative
+"Graders and sorters, agricultural products","Farming, fishing, and forestry occupations",58.0,15.7,717.0,0,0.4281701625499449,0,correct
+Miscellaneous agricultural workers,"Farming, fishing, and forestry occupations",765.0,3.0,718.0,1,0.29065965505553104,0,false negative
+First-line supervisors of construction trades and extraction workers,Construction and extraction occupations,788.0,5.2,1519.0,1,0.7717138999114779,1,correct
+"Brickmasons, blockmasons, and stonemasons",Construction and extraction occupations,121.0,9.5,1140.0,1,0.8672384932289294,1,correct
+Carpenters,Construction and extraction occupations,1178.0,5.8,1019.0,1,0.8124164100129729,1,correct
+"Carpet, floor, and tile installers and finishers",Construction and extraction occupations,105.0,8.7,989.0,1,0.7728428503815246,1,correct
+"Cement masons, concrete finishers, and terrazzo workers",Construction and extraction occupations,51.0,2.2,,1,0.7174231653113555,1,correct
+Construction laborers,Construction and extraction occupations,2382.0,7.3,939.0,1,0.7184918425975345,1,correct
+Construction equipment operators,Construction and extraction occupations,404.0,8.3,1230.0,1,0.8385370156676035,1,correct
+"Drywall installers, ceiling tile installers, and tapers",Construction and extraction occupations,122.0,4.0,812.0,1,0.7626637048530844,1,correct
+Electricians,Construction and extraction occupations,1063.0,9.3,1376.0,1,0.713373467667786,1,correct
+Painters and paperhangers,Construction and extraction occupations,485.0,4.7,829.0,1,0.7084966962929072,1,correct
+"Plumbers, pipefitters, and steamfitters",Construction and extraction occupations,624.0,7.1,1198.0,1,0.781438336897893,1,correct
+Roofers,Construction and extraction occupations,259.0,4.2,910.0,1,0.7919624428582288,1,correct
+Sheet metal workers,Construction and extraction occupations,148.0,7.1,1154.0,1,0.8052330231581546,1,correct
+"Helpers, construction trades",Construction and extraction occupations,53.0,12.1,,0,0.8407231127306749,1,false positive
+Construction and building inspectors,Construction and extraction occupations,120.0,10.0,1256.0,1,0.5879496450586708,1,correct
+Highway maintenance workers,Construction and extraction occupations,61.0,5.2,1116.0,1,0.6653838815955071,1,correct
+"First-line supervisors of mechanics, installers, and repairers","Installation, maintenance, and repair occupations",285.0,7.8,1434.0,1,0.6598261831629515,1,correct
+"Computer, automated teller, and office machine repairers","Installation, maintenance, and repair occupations",132.0,13.2,1059.0,0,0.5604921047876279,1,false positive
+Radio and telecommunications equipment installers and repairers,"Installation, maintenance, and repair occupations",140.0,13.5,1277.0,0,0.43399612323837494,0,correct
+Security and fire alarm systems installers,"Installation, maintenance, and repair occupations",58.0,14.1,,0,0.5988987838173443,1,false positive
+Aircraft mechanics and service technicians,"Installation, maintenance, and repair occupations",165.0,9.1,1485.0,1,0.5256626031389343,1,correct
+Automotive body and related repairers,"Installation, maintenance, and repair occupations",130.0,8.5,1123.0,1,0.620830415270032,1,correct
+Automotive service technicians and mechanics,"Installation, maintenance, and repair occupations",901.0,11.2,1055.0,0,0.5163168786150756,1,false positive
+Bus and truck mechanics and diesel engine specialists,"Installation, maintenance, and repair occupations",369.0,7.1,1148.0,1,0.5950093492489361,1,correct
+Heavy vehicle and mobile equipment service technicians and mechanics,"Installation, maintenance, and repair occupations",168.0,6.5,1276.0,1,0.6201081080170014,1,correct
+"Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers","Installation, maintenance, and repair occupations",106.0,6.1,824.0,1,0.5069891605401592,1,correct
+"Heating, air conditioning, and refrigeration mechanics and installers","Installation, maintenance, and repair occupations",561.0,10.4,1145.0,0,0.48630077605722377,0,correct
+Home appliance repairers,"Installation, maintenance, and repair occupations",52.0,11.0,,0,0.602611112889248,1,false positive
+Industrial and refractory machinery mechanics,"Installation, maintenance, and repair occupations",329.0,5.6,1256.0,1,0.4902079664210848,0,false negative
+"Maintenance and repair workers, general","Installation, maintenance, and repair occupations",717.0,12.3,1159.0,0,0.44862440305164986,0,correct
+"Maintenance workers, machinery","Installation, maintenance, and repair occupations",67.0,14.6,1384.0,0,0.4985693093122701,0,correct
+Electrical power-line installers and repairers,"Installation, maintenance, and repair occupations",144.0,12.4,1725.0,0,0.7152970665366156,1,false positive
+Telecommunications line installers and repairers,"Installation, maintenance, and repair occupations",110.0,13.2,1410.0,0,0.530034141098501,1,false positive
+Precision instrument and equipment repairers,"Installation, maintenance, and repair occupations",55.0,6.8,,1,0.4455355239308812,0,false negative
+"Other installation, maintenance, and repair workers","Installation, maintenance, and repair occupations",211.0,4.9,1073.0,1,0.5122225957390982,1,correct
+First-line supervisors of production and operating workers,Production occupations,749.0,12.5,1304.0,0,0.2798443236397642,0,correct
+"Electrical, electronics, and electromechanical assemblers",Production occupations,113.0,10.0,820.0,1,0.2919362335582303,0,false negative
+Other assemblers and fabricators,Production occupations,873.0,18.0,903.0,0,0.18511478171721613,0,correct
+Bakers,Production occupations,277.0,9.5,758.0,1,0.17365218982895658,0,false negative
+"Butchers and other meat, poultry, and fish processing workers",Production occupations,255.0,21.4,772.0,0,0.26267387474980575,0,correct
+Food batchmakers,Production occupations,93.0,14.3,819.0,0,0.208424193002897,0,correct
+"Food processing workers, all other",Production occupations,119.0,22.0,815.0,0,0.2862416571714858,0,correct
+Computer numerically controlled tool operators and programmers,Production occupations,77.0,14.9,987.0,0,0.4822372779643205,0,correct
+"Cutting, punching, and press machine setters, operators, and tenders, metal and plastic",Production occupations,53.0,12.4,,0,0.46173568997633857,0,correct
+Machinists,Production occupations,309.0,9.0,1093.0,1,0.4870768059846339,0,false negative
+"Welding, soldering, and brazing workers",Production occupations,573.0,8.0,1062.0,1,0.4481289313126308,0,false negative
+Other metal workers and plastic workers,Production occupations,307.0,13.7,978.0,0,0.2832353926663627,0,correct
+Printing press operators,Production occupations,142.0,13.2,936.0,0,0.2150003403470521,0,correct
+Laundry and dry-cleaning workers,Production occupations,137.0,18.9,658.0,0,0.2470911889629969,0,correct
+Sewing machine operators,Production occupations,92.0,14.5,710.0,0,0.20214365865536665,0,correct
+"Tailors, dressmakers, and sewers",Production occupations,60.0,11.2,,0,0.3361360884990532,0,correct
+Stationary engineers and boiler operators,Production occupations,108.0,19.3,1390.0,0,0.5868530219164415,1,false positive
+Water and wastewater treatment plant and system operators,Production occupations,118.0,6.3,1209.0,1,0.48752945720112956,0,false negative
+"Chemical processing machine setters, operators, and tenders",Production occupations,55.0,8.1,,1,0.5263254900217647,1,correct
+"Crushing, grinding, polishing, mixing, and blending workers",Production occupations,71.0,16.5,1023.0,0,0.4045739342329737,0,correct
+"Inspectors, testers, sorters, samplers, and weighers",Production occupations,737.0,13.9,1042.0,0,0.25339331907953,0,correct
+Dental and ophthalmic laboratory technicians and medical appliance technicians,Production occupations,75.0,11.0,947.0,0,0.3719505467813716,0,correct
+Packaging and filling machine operators and tenders,Production occupations,242.0,19.7,741.0,0,0.24293265936208858,0,correct
+Painting workers,Production occupations,173.0,7.8,909.0,1,0.31704161023511745,0,false negative
+Helpers--production workers,Production occupations,68.0,17.1,,0,0.3712411883836075,0,correct
+Other production workers,Production occupations,1286.0,18.7,911.0,0,0.20327922485858188,0,correct
+Supervisors of transportation and material moving workers,Transportation and material moving occupations,302.0,12.4,1138.0,0,0.24743937165765187,0,correct
+Aircraft pilots and flight engineers,Transportation and material moving occupations,201.0,1.6,2124.0,1,0.6585124458168308,1,correct
+Flight attendants,Transportation and material moving occupations,129.0,16.5,1247.0,0,0.3260622540924919,0,correct
+"Bus drivers, school",Transportation and material moving occupations,210.0,27.1,925.0,0,0.33441377869590605,0,correct
+"Bus drivers, transit and intercity",Transportation and material moving occupations,268.0,32.2,948.0,0,0.2149963390798991,0,correct
+Driver/sales workers and truck drivers,Transportation and material moving occupations,3583.0,20.2,1055.0,0,0.2570920831875377,0,correct
+Shuttle drivers and chauffeurs,Transportation and material moving occupations,82.0,24.3,,0,0.3213415110954622,0,correct
+Taxi drivers,Transportation and material moving occupations,575.0,25.6,825.0,0,0.32448551079862875,0,correct
+"Motor vehicle operators, all other",Transportation and material moving occupations,144.0,27.2,833.0,0,0.1830363156839369,0,correct
+Railroad conductors and yardmasters,Transportation and material moving occupations,56.0,20.9,1666.0,0,0.640151819995755,1,false positive
+Parking attendants,Transportation and material moving occupations,76.0,29.3,,0,0.30153503087619987,0,correct
+Transportation service attendants,Transportation and material moving occupations,92.0,12.1,793.0,0,0.25308192246230915,0,correct
+Crane and tower operators,Transportation and material moving occupations,59.0,12.7,1260.0,0,0.36220488891007785,0,correct
+Industrial truck and tractor operators,Transportation and material moving occupations,640.0,22.0,898.0,0,0.42023966176811883,0,correct
+Cleaners of vehicles and equipment,Transportation and material moving occupations,396.0,17.2,751.0,0,0.2277038327019601,0,correct
+"Laborers and freight, stock, and material movers, hand",Transportation and material moving occupations,2203.0,19.7,819.0,0,0.12257828538364206,0,correct
+"Packers and packagers, hand",Transportation and material moving occupations,582.0,20.2,719.0,0,0.1449198670246672,0,correct
+Stockers and order fillers,Transportation and material moving occupations,1696.0,19.4,743.0,0,0.08541625888408597,0,correct
+Refuse and recyclable material collectors,Transportation and material moving occupations,127.0,24.2,943.0,0,0.26214004976270794,0,correct
+Other material moving workers,Transportation and material moving occupations,77.0,14.9,1007.0,0,0.28918010375152503,0,correct

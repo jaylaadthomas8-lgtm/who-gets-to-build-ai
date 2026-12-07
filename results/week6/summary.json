@@ -1,0 +1,43 @@
+{
+  "n": 366,
+  "pos_rate": 0.43989071038251365,
+  "cutoff": 10.16,
+  "missing_earnings": 38,
+  "dummy_acc": 0.5601258793039614,
+  "heldout_n": 74,
+  "mcnemar_A_only_right": 0,
+  "mcnemar_B_only_right": 1,
+  "mcnemar_p": 1.0,
+  "oof_confusion": [
+    [
+      152,
+      53
+    ],
+    [
+      52,
+      109
+    ]
+  ],
+  "seed_stability": {
+    "A": {
+      "occupations_that_flip": 42,
+      "f1_min": 0.6481481481481481,
+      "f1_max": 0.6666666666666666
+    },
+    "B": {
+      "occupations_that_flip": 16,
+      "f1_min": 0.6728395061728395,
+      "f1_max": 0.6890243902439024
+    }
+  },
+  "flip_median_dist": 3.0500000000000003,
+  "missing_recall_A": 0.3888888888888889,
+  "missing_recall_B": 0.5,
+  "missing_n_underrep": 18,
+  "perm": {
+    "real_auc": 0.7738451589061345,
+    "shuffled_mean": 0.500984571322986,
+    "shuffled_max": 0.6015336289726533,
+    "p": 0.009900990099009901
+  }
+}

@@ -1,0 +1,13 @@
+occupation,group,pct_black,median_weekly_earnings,oof_prob_A,error
+"Physical scientists, all other","Life, physical, and social science occupations",10.4,1752.0,0.8571727711696235,false positive
+"News analysts, reporters, and journalists","Arts, design, entertainment, sports, and media occupations",11.7,1871.0,0.843245828568801,false positive
+"Helpers, construction trades",Construction and extraction occupations,12.1,,0.8407231127306749,false positive
+Nurse practitioners,Healthcare practitioners and technical occupations,11.1,2373.0,0.8390446403693057,false positive
+Bakers,Production occupations,9.5,758.0,0.17365218982895658,false negative
+Project management specialists,Business and financial operations occupations,11.1,2016.0,0.805746812222702,false positive
+"Hosts and hostesses, restaurant, lounge, and coffee shop",Food preparation and serving related occupations,8.5,605.0,0.19982933317934964,false negative
+Bartenders,Food preparation and serving related occupations,7.4,1008.0,0.21131544105995842,false negative
+Computer systems analysts,Computer and mathematical occupations,15.0,1843.0,0.780163756606994,false positive
+Information security analysts,Computer and mathematical occupations,13.8,2287.0,0.7796050841960578,false positive
+Computer network architects,Computer and mathematical occupations,11.0,2259.0,0.7693518770520048,false positive
+"Bookkeeping, accounting, and auditing clerks",Office and administrative support occupations,8.4,1037.0,0.23780589427845017,false negative

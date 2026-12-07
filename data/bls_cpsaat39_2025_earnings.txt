@@ -1,0 +1,331 @@
+# BLS CPS Table 39 (2025 annual averages): median weekly earnings of full-time wage and salary workers, both sexes.
+# Source: https://www.bls.gov/cps/cpsaat39.htm . Only occupations with a published median (BLS requires 50,000+ full-time workers) are listed.
+# occupation|median_weekly_earnings
+Chief executives|2908
+General and operations managers|1739
+Advertising and promotions managers|1655
+Marketing managers|1890
+Sales managers|1997
+Public relations and fundraising managers|1741
+Administrative services managers|1450
+Facilities managers|1538
+Computer and information systems managers|2599
+Financial managers|1877
+Human resources managers|1833
+Training and development managers|1411
+Industrial production managers|1905
+Purchasing managers|1752
+Transportation, storage, and distribution managers|1340
+Farmers, ranchers, and other agricultural managers|1045
+Construction managers|1879
+Education and childcare administrators|1769
+Architectural and engineering managers|2906
+Food service managers|1032
+Lodging managers|1270
+Medical and health services managers|1595
+Property, real estate, and community association managers|1384
+Social and community service managers|1473
+Personal service managers, all other|1014
+Managers, all other|1905
+Wholesale and retail buyers, except farm products|1101
+Purchasing agents, except wholesale, retail, and farm products|1401
+Claims adjusters, appraisers, examiners, and investigators|1325
+Compliance officers|1518
+Cost estimators|1767
+Human resources workers|1488
+Compensation, benefits, and job analysis specialists|1336
+Training and development specialists|1426
+Logisticians|1307
+Project management specialists|2016
+Management analysts|1847
+Meeting, convention, and event planners|1394
+Fundraisers|1622
+Market research analysts and marketing specialists|1755
+Business operations specialists, all other|1471
+Accountants and auditors|1731
+Budget analysts|1768
+Financial and investment analysts|1910
+Personal financial advisors|1897
+Insurance underwriters|1738
+Credit counselors and loan officers|1405
+Tax preparers|1312
+Other financial specialists|1497
+Computer systems analysts|1843
+Information security analysts|2287
+Computer programmers|2043
+Software developers|2506
+Software quality assurance analysts and testers|1670
+Computer support specialists|1446
+Database administrators and architects|2405
+Network and computer systems administrators|1763
+Computer network architects|2259
+Computer occupations, all other|1742
+Operations research analysts|1768
+Statisticians|1880
+Other mathematical science occupations|1985
+Architects, except landscape and naval|2009
+Aerospace engineers|2205
+Chemical engineers|2416
+Civil engineers|1999
+Computer hardware engineers|2478
+Electrical and electronics engineers|2226
+Industrial engineers, including health and safety|1900
+Materials engineers|1858
+Mechanical engineers|2080
+Engineers, all other|2162
+Other drafters|1229
+Electrical and electronic engineering technologists and technicians|1572
+Other engineering technologists and technicians, except drafters|1262
+Biological scientists|1568
+Medical scientists|1764
+Chemists and materials scientists|2079
+Environmental scientists and specialists, including health|1839
+Physical scientists, all other|1752
+Other psychologists|1912
+Agricultural and food science technicians|975
+Chemical technicians|1126
+Other life, physical, and social science technicians|1236
+Occupational health and safety specialists and technicians|1173
+Substance abuse and behavioral disorder counselors|1120
+Educational, guidance, and career counselors and advisors|1330
+Mental health counselors|1371
+Counselors, all other|1149
+Child, family, and school social workers|1426
+Healthcare social workers|1361
+Social workers, all other|1298
+Probation officers and correctional treatment specialists|1296
+Social and human service assistants|1071
+Other community and social service specialists|1275
+Clergy|1367
+Directors, religious activities and education|1198
+Religious workers, all other|1019
+Lawyers|2622
+Judges, magistrates, and other judicial workers|2292
+Paralegals and legal assistants|1232
+Title examiners, abstractors, and searchers|1142
+Legal support workers, all other|1280
+Postsecondary teachers|1875
+Preschool and kindergarten teachers|840
+Elementary and middle school teachers|1275
+Secondary school teachers|1455
+Special education teachers|1287
+Other teachers and instructors|1189
+Archivists, curators, and museum technicians|1329
+Librarians and media collections specialists|1217
+Teaching assistants|766
+Other educational instruction and library workers|1304
+Artists and related workers|1516
+Graphic designers|1231
+Interior designers|1400
+Other designers|1519
+Producers and directors|1790
+Coaches and scouts|1163
+News analysts, reporters, and journalists|1871
+Public relations specialists|1830
+Editors|1381
+Writers and authors|1439
+Broadcast, sound, and lighting technicians|1465
+Photographers|1022
+Television, video, and film camera operators and editors|1800
+Dentists|3293
+Dietitians and nutritionists|1342
+Pharmacists|2490
+Other physicians|3100
+Surgeons|4749
+Physician assistants|2408
+Occupational therapists|1594
+Physical therapists|1743
+Respiratory therapists|1366
+Speech-language pathologists|1573
+Therapists, all other|1332
+Veterinarians|2302
+Registered nurses|1563
+Nurse practitioners|2373
+Clinical laboratory technologists and technicians|1233
+Dental hygienists|1496
+Cardiovascular technologists and technicians|1198
+Diagnostic medical sonographers|1786
+Radiologic technologists and technicians|1350
+Magnetic resonance imaging technologists|1436
+Emergency medical technicians|1013
+Paramedics|1636
+Pharmacy technicians|925
+Psychiatric technicians|1069
+Surgical technologists|1231
+Veterinary technologists and technicians|835
+Dietetic technicians and ophthalmic medical technicians|700
+Licensed practical and licensed vocational nurses|1084
+Medical records specialists|1027
+Miscellaneous health technologists and technicians|1204
+Other healthcare practitioners and technical occupations|1324
+Home health aides|752
+Personal care aides|748
+Nursing assistants|764
+Orderlies and psychiatric aides|817
+Physical therapist assistants and aides|1080
+Massage therapists|904
+Dental assistants|845
+Medical assistants|862
+Phlebotomists|800
+Other healthcare support workers|933
+First-line supervisors of police and detectives|1890
+First-line supervisors of firefighting and prevention workers|1826
+First-line supervisors of security workers|1046
+Firefighters|1555
+Correctional officers and jailers|1220
+Detectives and criminal investigators|1649
+Police officers|1480
+Private detectives and investigators|1425
+Security guards and gambling surveillance officers|819
+Other protective service workers|837
+Chefs and head cooks|951
+First-line supervisors of food preparation and serving workers|784
+Cooks|690
+Food preparation workers|651
+Bartenders|1008
+Fast food and counter workers|610
+Waiters and waitresses|662
+Food servers, nonrestaurant|697
+Dining room and cafeteria attendants and bartender helpers|650
+Dishwashers|622
+Hosts and hostesses, restaurant, lounge, and coffee shop|605
+First-line supervisors of housekeeping and janitorial workers|929
+First-line supervisors of landscaping, lawn service, and groundskeeping workers|1037
+Janitors and building cleaners|761
+Maids and housekeeping cleaners|690
+Pest control workers|969
+Landscaping and groundskeeping workers|783
+Tree trimmers and pruners|813
+Animal caretakers|733
+Gambling services workers|1001
+Other entertainment attendants and related workers|715
+Barbers|901
+Hairdressers, hairstylists, and cosmetologists|752
+Manicurists and pedicurists|750
+Baggage porters, bellhops, and concierges|996
+Childcare workers|685
+Exercise trainers and group fitness instructors|829
+Recreation workers|756
+Personal care and service workers, all other|724
+First-line supervisors of retail sales workers|1080
+First-line supervisors of non-retail sales workers|1417
+Cashiers|639
+Counter and rental clerks|749
+Parts salespersons|773
+Retail salespersons|913
+Advertising sales agents|1605
+Insurance sales agents|1254
+Securities, commodities, and financial services sales agents|2084
+Travel agents|1106
+Sales representatives of services, except advertising, insurance, financial services, and travel|1571
+Sales representatives, wholesale and manufacturing|1453
+Real estate brokers and sales agents|1253
+Sales engineers|2797
+Door-to-door sales workers, news and street vendors, and related workers|908
+Sales and related workers, all other|1179
+First-line supervisors of office and administrative support workers|1184
+Bill and account collectors|990
+Billing and posting clerks|948
+Bookkeeping, accounting, and auditing clerks|1037
+Payroll and timekeeping clerks|1020
+Tellers|827
+Financial clerks, all other|1441
+Court, municipal, and license clerks|1002
+Customer service representatives|934
+Eligibility interviewers, government programs|1115
+File Clerks|953
+Hotel, motel, and resort desk clerks|707
+Interviewers, except eligibility and loan|827
+Loan interviewers and clerks|1016
+Order clerks|800
+Human resources assistants, except payroll and timekeeping|1065
+Receptionists and information clerks|820
+Reservation and transportation ticket agents and travel clerks|910
+Information and record clerks, all other|1019
+Couriers and messengers|863
+Public safety telecommunicators|1029
+Dispatchers, except police, fire, and ambulance|1007
+Postal service clerks|1097
+Postal service mail carriers|1254
+Production, planning, and expediting clerks|1293
+Shipping, receiving, and inventory clerks|882
+Weighers, measurers, checkers, and samplers, recordkeeping|914
+Executive secretaries and executive administrative assistants|1423
+Medical secretaries and administrative assistants|1011
+Secretaries and administrative assistants, except legal, medical, and executive|960
+Data entry keyers|897
+Insurance claims and policy processing clerks|901
+Office clerks, general|970
+Office and administrative support workers, all other|1080
+Graders and sorters, agricultural products|717
+Miscellaneous agricultural workers|718
+First-line supervisors of construction trades and extraction workers|1519
+Brickmasons, blockmasons, and stonemasons|1140
+Carpenters|1019
+Carpet, floor, and tile installers and finishers|989
+Construction laborers|939
+Construction equipment operators|1230
+Drywall installers, ceiling tile installers, and tapers|812
+Electricians|1376
+Painters and paperhangers|829
+Plumbers, pipefitters, and steamfitters|1198
+Roofers|910
+Sheet metal workers|1154
+Construction and building inspectors|1256
+Highway maintenance workers|1116
+First-line supervisors of mechanics, installers, and repairers|1434
+Computer, automated teller, and office machine repairers|1059
+Radio and telecommunications equipment installers and repairers|1277
+Aircraft mechanics and service technicians|1485
+Automotive body and related repairers|1123
+Automotive service technicians and mechanics|1055
+Bus and truck mechanics and diesel engine specialists|1148
+Heavy vehicle and mobile equipment service technicians and mechanics|1276
+Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers|824
+Heating, air conditioning, and refrigeration mechanics and installers|1145
+Industrial and refractory machinery mechanics|1256
+Maintenance and repair workers, general|1159
+Maintenance workers, machinery|1384
+Electrical power-line installers and repairers|1725
+Telecommunications line installers and repairers|1410
+Other installation, maintenance, and repair workers|1073
+First-line supervisors of production and operating workers|1304
+Electrical, electronics, and electromechanical assemblers|820
+Other assemblers and fabricators|903
+Bakers|758
+Butchers and other meat, poultry, and fish processing workers|772
+Food batchmakers|819
+Food processing workers, all other|815
+Computer numerically controlled tool operators and programmers|987
+Machinists|1093
+Welding, soldering, and brazing workers|1062
+Other metal workers and plastic workers|978
+Printing press operators|936
+Laundry and dry-cleaning workers|658
+Sewing machine operators|710
+Stationary engineers and boiler operators|1390
+Water and wastewater treatment plant and system operators|1209
+Crushing, grinding, polishing, mixing, and blending workers|1023
+Inspectors, testers, sorters, samplers, and weighers|1042
+Dental and ophthalmic laboratory technicians and medical appliance technicians|947
+Packaging and filling machine operators and tenders|741
+Painting workers|909
+Other production workers|911
+Supervisors of transportation and material moving workers|1138
+Aircraft pilots and flight engineers|2124
+Flight attendants|1247
+Bus drivers, school|925
+Bus drivers, transit and intercity|948
+Driver/sales workers and truck drivers|1055
+Taxi drivers|825
+Motor vehicle operators, all other|833
+Railroad conductors and yardmasters|1666
+Transportation service attendants|793
+Crane and tower operators|1260
+Industrial truck and tractor operators|898
+Cleaners of vehicles and equipment|751
+Laborers and freight, stock, and material movers, hand|819
+Packers and packagers, hand|719
+Stockers and order fillers|743
+Refuse and recyclable material collectors|943
+Other material moving workers|1007

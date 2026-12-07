@@ -1,0 +1,23 @@
+group,n,errors,error_rate,fp,fn
+"Farming, fishing, and forestry occupations",3.0,2.0,0.6666666666666666,0.0,2.0
+Building and grounds cleaning and maintenance occupations,7.0,4.0,0.5714285714285714,3.0,1.0
+Computer and mathematical occupations,15.0,8.0,0.5333333333333333,7.0,1.0
+Personal care and service occupations,14.0,7.0,0.5,2.0,5.0
+Protective service occupations,13.0,6.0,0.46153846153846156,4.0,2.0
+Sales and related occupations,16.0,7.0,0.4375,1.0,6.0
+"Installation, maintenance, and repair occupations",19.0,8.0,0.42105263157894735,6.0,2.0
+Legal occupations,5.0,2.0,0.4,1.0,1.0
+Business and financial operations occupations,26.0,10.0,0.38461538461538464,6.0,4.0
+"Arts, design, entertainment, sports, and media occupations",18.0,6.0,0.3333333333333333,5.0,1.0
+Management occupations,27.0,9.0,0.3333333333333333,7.0,2.0
+Community and social service occupations,13.0,4.0,0.3076923076923077,2.0,2.0
+Healthcare support occupations,11.0,3.0,0.2727272727272727,0.0,3.0
+Production occupations,26.0,7.0,0.2692307692307692,1.0,6.0
+Healthcare practitioners and technical occupations,33.0,8.0,0.24242424242424243,4.0,4.0
+"Life, physical, and social science occupations",10.0,2.0,0.2,1.0,1.0
+Office and administrative support occupations,38.0,7.0,0.18421052631578946,0.0,7.0
+Food preparation and serving related occupations,11.0,2.0,0.18181818181818182,0.0,2.0
+Architecture and engineering occupations,14.0,1.0,0.07142857142857142,1.0,0.0
+Construction and extraction occupations,16.0,1.0,0.0625,1.0,0.0
+Transportation and material moving occupations,20.0,1.0,0.05,1.0,0.0
+"Education, training, and library occupations",11.0,0.0,0.0,0.0,0.0
