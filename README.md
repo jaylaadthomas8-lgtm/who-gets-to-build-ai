@@ -31,7 +31,8 @@ who-gets-to-build-ai/
 │   ├── 01_baseline_model.ipynb     # Week 3: logistic regression baseline vs. dummy and random forest
 │   ├── 02_model_optimization.ipynb # Week 4: feature experiments, nested-CV tuning of 4 models, SHAP
 │   ├── 03_deployment.ipynb         # Week 5: export the model, FastAPI service, smoke test
-│   └── 04_testing_and_debugging.ipynb  # Week 6: A/B test, error analysis, seed and leakage checks
+│   ├── 04_testing_and_debugging.ipynb  # Week 6: A/B test, error analysis, seed and leakage checks
+│   └── 05_demo.ipynb               # Week 8: live demo (opens and runs in Google Colab)
 ├── src/
 │   ├── pipeline.py                 # data loading, features, Model A (v1.0) and Model B (v1.1)
 │   ├── train_and_export_v1.py      # Week 5: saves app/model_v1.joblib
@@ -49,6 +50,10 @@ who-gets-to-build-ai/
 ├── results/                        # Week 5 smoke test and Week 6 test results
 └── docs/                           # final report and presentation
 ```
+
+## Live demo
+Open the demo in Google Colab and click **Runtime › Run all**:
+https://colab.research.google.com/github/jaylaadthomas8-lgtm/who-gets-to-build-ai/blob/main/notebooks/05_demo.ipynb
 
 ## How to run it
 ```bash
